@@ -1,5 +1,7 @@
 <?php
-session_start();
+if (session_status() === PHP_SESSION_NONE) {
+    session_start();
+}
 
 // Define base URL and root path
 define('BASE_URL', 'http://itemnestpk.infinityfreeapp.com/');
