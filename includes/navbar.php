@@ -1,7 +1,9 @@
 <?php
-// Check if config is already loaded
 if (!isset($_SESSION)) {
     session_start();
+}
+if (!class_exists('Notification')) {
+    require_once dirname(__FILE__) . '/../classes/Notification.php';
 }
 ?>
 <nav class="navbar">
