@@ -1,0 +1,9 @@
+# Large files
+Project ss.zip
+Project Video.mp4
+
+# User uploaded images (runtime files)
+assets/images/*.webp
+assets/images/*.jpg
+assets/images/*.png
+assets/images/*.jpeg
