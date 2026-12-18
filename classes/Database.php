@@ -1,9 +1,9 @@
 <?php
 class Database {
-    private $host = "localhost";
-    private $user = "root";
-    private $pass = "";
-    private $dbname = "itemnest_db";
+    private $host = "sql310.infinityfree.com";
+    private $user = "if0_43729811";
+    private $pass = "9SQOHWyE7xZ";
+    private $dbname = "if0_43729811_itemnest_db";
     protected $conn;
 
     public function connect() {

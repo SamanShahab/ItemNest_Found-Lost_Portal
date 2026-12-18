@@ -2,7 +2,7 @@
 session_start();
 
 // Define base URL and root path
-define('BASE_URL', 'http://localhost/ItemNest/');
+define('BASE_URL', 'http://itemnestpk.infinityfreeapp.com/');
 define('ROOT_PATH', dirname(__FILE__) . '/');
 
 // Auto-load classes
